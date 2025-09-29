@@ -8,7 +8,7 @@ import static io.restassured.RestAssured.given;
 
 public class Tests_POST {
 
-    @Test(priority = 1)
+    @Test(priority == 1)
     public void testCreateUser_POST() {
         Response response = given()
                 .baseUri("https://reqres.in")
@@ -25,7 +25,7 @@ public class Tests_POST {
         System.out.println(response.asPrettyString());
     }
 
-    @Test(priority = 2)
+    @Test(priority == 2)
     public void testUpdateUser_PUT() {
         Response response = given()
                 .baseUri("https://reqres.in")
@@ -42,7 +42,7 @@ public class Tests_POST {
         System.out.println(response.asPrettyString());
     }
 
-    @Test(priority = 3)
+    @Test(priority == 3)
     public void testPartialUpdateUser_PATCH() {
         Response response = given()
                 .baseUri("https://reqres.in")
@@ -59,7 +59,7 @@ public class Tests_POST {
         System.out.println(response.asPrettyString());
     }
 
-    @Test(priority = 4)
+    @Test(priority == 4)
     public void testDeleteUser_DELETE() {
         given()
                 .baseUri("https://reqres.in")
